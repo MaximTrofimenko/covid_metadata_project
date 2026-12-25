@@ -1,0 +1,18 @@
+view,diagnosis,image_count,patient_count,percent_in_view
+AP,COVID-19,146,100,71.92
+AP,Pneumonia,50,34,24.63
+AP,Normal,5,5,2.46
+AP,Other,2,2,0.99
+AP ERECT,Pneumonia,1,1,100.00
+AP SUPINE,COVID-19,136,87,58.12
+AP SUPINE,Unknown,72,18,30.77
+AP SUPINE,Pneumonia,23,14,9.83
+AP SUPINE,Normal,3,2,1.28
+L,Pneumonia,51,39,60.71
+L,COVID-19,26,22,30.95
+L,Other,7,6,8.33
+PA,COVID-19,196,139,56.98
+PA,Pneumonia,117,76,34.01
+PA,Unknown,12,10,3.49
+PA,Normal,10,10,2.91
+PA,Other,9,9,2.62

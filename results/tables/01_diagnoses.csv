@@ -1,0 +1,6 @@
+diagnosis,image_count,patient_count,image_percent,known_age_count,average_known_age,min_known_age,max_known_age
+COVID-19,504,295,58.20,377,57.7,20.0,94.0
+Pneumonia,242,114,27.94,226,49.0,18.0,90.0
+Unknown,84,27,9.70,0,,,
+Normal,18,17,2.08,16,55.3,27.0,78.0
+Other,18,11,2.08,17,42.4,20.0,78.0

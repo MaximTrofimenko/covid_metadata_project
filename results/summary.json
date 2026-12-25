@@ -1,0 +1,27 @@
+{
+  "source_commit": "78543292f8b01d5e0ed1d0e15dce71949f0657bb",
+  "source_sha256": "44c17f903525980c3720c3b978d8c01663e5437c43a4df229a4040e87efc27ef",
+  "raw_rows": 950,
+  "clean_rows": 950,
+  "xray_images": 866,
+  "xray_patients": 449,
+  "ct_images": 84,
+  "covid_images": 504,
+  "covid_patients": 295,
+  "covid_percent": 58.2,
+  "median_age": 55.0,
+  "xray_missing_age": 230,
+  "monthly_images": 98,
+  "monthly_percent": 11.32,
+  "selected_images": 256,
+  "largest_known_age_group": "65+",
+  "peak_month_2020": "2020-03",
+  "date_precision_all_rows": {
+    "month": 7,
+    "day": 104,
+    "year": 547,
+    "unparsed": 3,
+    "missing": 289
+  },
+  "full_duplicates": 0
+}

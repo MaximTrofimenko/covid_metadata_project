@@ -1,0 +1,26 @@
+finding_raw,diagnosis
+Pneumonia/Viral/COVID-19,COVID-19
+No Finding,Normal
+Tuberculosis,Other
+Pneumonia,Pneumonia
+Pneumonia/Aspiration,Pneumonia
+Pneumonia/Bacterial,Pneumonia
+Pneumonia/Bacterial/Chlamydophila,Pneumonia
+Pneumonia/Bacterial/E.Coli,Pneumonia
+Pneumonia/Bacterial/Klebsiella,Pneumonia
+Pneumonia/Bacterial/Legionella,Pneumonia
+Pneumonia/Bacterial/Mycoplasma,Pneumonia
+Pneumonia/Bacterial/Nocardia,Pneumonia
+Pneumonia/Bacterial/Staphylococcus/MRSA,Pneumonia
+Pneumonia/Bacterial/Streptococcus,Pneumonia
+Pneumonia/Fungal/Aspergillosis,Pneumonia
+Pneumonia/Fungal/Pneumocystis,Pneumonia
+Pneumonia/Lipoid,Pneumonia
+Pneumonia/Viral/Herpes,Pneumonia
+Pneumonia/Viral/Influenza,Pneumonia
+Pneumonia/Viral/Influenza/H1N1,Pneumonia
+Pneumonia/Viral/MERS-CoV,Pneumonia
+Pneumonia/Viral/SARS,Pneumonia
+Pneumonia/Viral/Varicella,Pneumonia
+Unknown,Unknown
+todo,Unknown

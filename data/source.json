@@ -1,0 +1,12 @@
+{
+  "name": "COVID-19 Chest X-Ray Dataset",
+  "repository": "https://github.com/ieee8023/covid-chestxray-dataset",
+  "schema": "https://github.com/ieee8023/covid-chestxray-dataset/blob/master/SCHEMA.md",
+  "commit": "78543292f8b01d5e0ed1d0e15dce71949f0657bb",
+  "commit_date": "2021-03-22T23:02:36Z",
+  "url": "https://raw.githubusercontent.com/ieee8023/covid-chestxray-dataset/78543292f8b01d5e0ed1d0e15dce71949f0657bb/metadata.csv",
+  "download_date": "2026-12-12",
+  "sha256": "44c17f903525980c3720c3b978d8c01663e5437c43a4df229a4040e87efc27ef",
+  "rows": 950,
+  "columns": 30
+}

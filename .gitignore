@@ -1,0 +1,11 @@
+.venv/
+venv/
+.idea/
+.uv-cache/
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+artifacts/
+spark-warehouse/
+derby.log
+covid_metadata_project.zip

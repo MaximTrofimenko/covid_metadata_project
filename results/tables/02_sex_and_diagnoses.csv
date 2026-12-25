@@ -1,0 +1,15 @@
+diagnosis,sex,image_count,patient_count,percent_in_diagnosis
+COVID-19,M,305,169,60.52
+COVID-19,F,153,93,30.36
+COVID-19,Unknown,46,33,9.13
+Normal,M,10,9,55.56
+Normal,F,7,7,38.89
+Normal,Unknown,1,1,5.56
+Other,M,13,8,72.22
+Other,F,5,3,27.78
+Pneumonia,M,129,61,53.31
+Pneumonia,F,98,45,40.50
+Pneumonia,Unknown,15,9,6.20
+Unknown,M,60,20,71.43
+Unknown,F,23,6,27.38
+Unknown,Unknown,1,1,1.19

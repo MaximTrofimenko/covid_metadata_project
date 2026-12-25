@@ -1,0 +1,13 @@
+diagnosis,patientid,age,place
+COVID-19,326b,94.0,1
+COVID-19,324b,93.0,2
+COVID-19,200,88.0,3
+Normal,315,78.0,1
+Normal,325,78.0,2
+Normal,313b,75.0,3
+Other,421,78.0,1
+Other,453,70.0,2
+Other,456,58.0,3
+Pneumonia,460,90.0,1
+Pneumonia,340,80.0,2
+Pneumonia,91,80.0,3
